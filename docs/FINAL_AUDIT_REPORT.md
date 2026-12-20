@@ -18,6 +18,11 @@
    - `SmsStatusReceiver.kt` now auto-requeues transient `RESULT_ERROR_NO_SERVICE` / `RESULT_ERROR_RADIO_OFF` failures with exponential backoff via `JobScheduler` while retries remain.
    - `settings_screen.dart` now exposes `Initial Retry Backoff` and full `Forwarding Profiles` CRUD (create/edit/delete).
    - `integration_flow_test.dart` caught and fixed a real duplicate default `FloatingActionButton` `Hero` tag exception (`rules_fab`, `targets_fab`) that crashed when pushing `PrivacyCenterScreen` from `HomeShell`'s `IndexedStack`.
+4. **Fixed double-country-code bug & modernized UI**:
+   - Both `validators.dart` and `PhoneValidator.kt` collapse duplicate country codes (`+91` + `919876543210` → `+919876543210`, `+91919876543210` → `+919876543210`), and `ConfigRepository.kt` auto-heals previously saved targets on load.
+   - `destinations_screen.dart` displays local digits only on Edit, adds quick country-code chips + live `Will forward to:` preview, and auto-links an active `"Forward All SMS"` rule when adding a target.
+   - Upgraded Material 3 theme (`app_theme.dart`), `BrandBadge`, `InitialAvatar`, animated gradient Hero card, Setup Checklist, onboarding hero graphics, and tinted live SMS preview.
+   - Improved `SmsSender.kt` `PendingIntent` request-code calculation (`* 31 + idx * 2`) and logged unmatched/paused SMS as `SUPPRESSED` (`NO_MATCH`) without SMS body text.
 
 ---
 
@@ -25,10 +30,10 @@
 
 | Artifact | Previous (`full`) | New (Offline) | Size Drop | Exact Bytes |
 | :--- | ---: | ---: | ---: | ---: |
-| `app-arm64-v8a-release.apk` | `17.47 MB` | **`7.98 MB`** | **−54.3%** | `8,372,326` |
-| `app-armeabi-v7a-release.apk` | `14.98 MB` | **`7.49 MB`** | **−50.0%** | `7,856,302` |
-| `app-x86_64-release.apk` | `18.91 MB` | **`8.17 MB`** | **−56.8%** | `8,563,880` |
-| `app-release.aab` | `48.90 MB` | **`48.69 MB`** | −0.4% | `51,057,847` |
+| `app-arm64-v8a-release.apk` | `17.47 MB` | **`8.00 MB`** | **−54.2%** | `8,383,730` |
+| `app-armeabi-v7a-release.apk` | `14.98 MB` | **`7.50 MB`** | **−49.9%** | `7,868,470` |
+| `app-x86_64-release.apk` | `18.91 MB` | **`8.18 MB`** | **−56.7%** | `8,572,916` |
+| `app-release.aab` | `48.90 MB` | **`48.75 MB`** | −0.3% | `51,120,274` |
 
 ### ARM64 APK Size Breakdown (`app-arm64-v8a-release.apk`)
 
