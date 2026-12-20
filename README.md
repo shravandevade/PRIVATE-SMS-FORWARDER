@@ -20,6 +20,7 @@
 </p>
 
 <p>
+  <a href="#-screenshots">Screenshots</a> •
   <a href="#-features">Features</a> •
   <a href="#-architecture">Architecture</a> •
   <a href="#-privacy--security">Privacy & Security</a> •
@@ -27,6 +28,55 @@
   <a href="#-build--install">Build & Install</a> •
   <a href="#-troubleshooting">Troubleshooting</a>
 </p>
+
+</div>
+
+---
+
+## 📱 Screenshots
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/03-dashboard.jpg" alt="Dashboard" width="210" /><br/>
+      <sub><strong>Home Dashboard</strong><br/>Status hero, checklist &amp; KPIs</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/04-rules.jpg" alt="Rules" width="210" /><br/>
+      <sub><strong>Smart Rules</strong><br/>OTP, Bank, Delivery &amp; Block</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/07-settings.jpg" alt="Settings" width="210" /><br/>
+      <sub><strong>Settings &amp; Format</strong><br/>Dual-SIM &amp; live SMS preview</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/08-privacy-center.jpg" alt="Privacy Center" width="210" /><br/>
+      <sub><strong>Privacy Center</strong><br/>Zero INTERNET &amp; storage audit</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/01-onboarding.jpg" alt="Onboarding" width="210" /><br/>
+      <sub><strong>Onboarding</strong><br/>100% offline intro</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/02-permissions.jpg" alt="Permissions" width="210" /><br/>
+      <sub><strong>Permissions</strong><br/>Minimal SMS access only</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/05-targets.jpg" alt="Targets" width="210" /><br/>
+      <sub><strong>Targets</strong><br/>Double-CC safe numbers</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/06-activity.jpg" alt="Activity & Queue" width="210" /><br/>
+      <sub><strong>Activity &amp; Queue</strong><br/>Metadata log &amp; retry queue</sub>
+    </td>
+  </tr>
+</table>
+
+<sub><em>Captured on real Android hardware with status bar cropped. Originals remain untouched in <code>screenshots/</code>.</em></sub>
 
 </div>
 
